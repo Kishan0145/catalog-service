@@ -8,5 +8,13 @@ import eslintConfigPrettier from "eslint-config-prettier/flat";
 export default defineConfig(
 	js.configs.recommended,
 	tseslint.configs.recommended,
-	eslintConfigPrettier
+	eslintConfigPrettier,
+	{
+		languageOptions: {
+			sourceType: 'commonjs',
+		},
+		rules: {
+			'@typescript-eslint/no-require-imports': 'off',
+		}
+	}
 );
